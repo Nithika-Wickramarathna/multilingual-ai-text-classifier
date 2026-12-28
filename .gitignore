@@ -3,5 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .env
-data/raw/ where to upload this
+data/raw/ 
 data/processed/
