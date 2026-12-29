@@ -68,9 +68,30 @@ with st.sidebar:
     )
 
 # ---------- Main page ----------
-st.title("🌐 Multilingual Text Classifier")
-st.write("Detect the **language**, **topic** and **sentiment** of Sinhala, Tamil or English text.")
+st.markdown(
+    """
+<style>
+.hero { padding: 1.5rem 0 1rem; }
+.hero h1 {
+    font-size: 2.6rem; font-weight: 800; margin-bottom: 0.3rem;
+    background: linear-gradient(90deg, #14B8A6, #6366F1);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero p { font-size: 1.1rem; opacity: 0.8; margin-bottom: 0.8rem; }
+.badges span {
+    display: inline-block; padding: 0.25rem 0.8rem; margin-right: 0.4rem;
+    border-radius: 999px; border: 1px solid rgba(20, 184, 166, 0.5); font-size: 0.85rem;
+}
+</style>
 
+<div class="hero">
+    <h1>Multilingual Text Classifier</h1>
+    <p>Detect the language, topic and sentiment of Sinhala, Tamil and English text.</p>
+    <div class="badges"><span>සිංහල</span><span>தமிழ்</span><span>English</span></div>
+</div>
+""",
+    unsafe_allow_html=True,
+)
 st.write("Try an example:")
 example_cols = st.columns(len(EXAMPLES))
 for col, (label, example_text) in zip(example_cols, EXAMPLES.items()):
