@@ -2,7 +2,7 @@
 
 A machine learning app that detects the **language**, **topic** and **sentiment** of text written in **Sinhala**, **Tamil** or **English**, the three languages used in Sri Lanka.
 
-**🔗 Live demo:** _add your Streamlit link here_
+**🔗 Live demo:** _it will be added later_
 
 ![App screenshot](docs/screenshot.png)
 
@@ -158,4 +158,4 @@ To reproduce the models, run the notebooks in order (05 creates the processed se
 **Nithika Wickramarathna**, AI Engineering undergraduate, SLIIT, Sri Lanka
 
 - GitHub: [Nithika-Wickramarathna](https://github.com/Nithika-Wickramarathna)
-- LinkedIn: _add your LinkedIn link here_
+- LinkedIn: https://www.linkedin.com/in/nithika-wickramarathna-7998682b9/
